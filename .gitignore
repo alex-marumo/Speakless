@@ -1,0 +1,14 @@
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore binary files
+ffmpeg.exe
+*.dll
+*.lib
+
+# Ignore generated audio (but keep sample input)
+*.wav
+*.mp3
+!lesson_recording.mp3
